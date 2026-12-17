@@ -1,0 +1,1 @@
+import{c as s,a as p}from"../chunks/disclose-version.CJAZVQXl.js";import{b as f,E as i,e as c,a6 as m,Z as d,h,m as u,p as l,f as v,a as _}from"../chunks/runtime.BUlmtGse.js";function y(t,a,...n){var e=t,o=m,r;f(()=>{o!==(o=a())&&(r&&(d(r),r=null),r=c(()=>o(e,...n)))},i),h&&(e=u)}function T(t,a){l(a,!0);var n=s(),e=v(n);y(e,()=>a.children),p(t,n),_()}export{T as component};

@@ -1,0 +1,1 @@
+import"../chunks/disclose-version.CJAZVQXl.js";import{p as m,a as p}from"../chunks/runtime.BUlmtGse.js";import{i as t}from"../chunks/lifecycle.Ds_HdBjU.js";import{T as r,a as i}from"../chunks/ToolLanding.CulJu6lS.js";function g(o,a){m(a,!1),t(),r(o,{get tool(){return i.mmm}}),p()}export{g as component};

@@ -155,6 +155,34 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://arvest.app/en/plugins</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvest.app/en/plugins"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvest.app/fr/plugins"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arvest.app/en/plugins"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arvest.app/fr/plugins</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvest.app/en/plugins"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvest.app/fr/plugins"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arvest.app/en/plugins"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arvest.app/en/arvest-v1</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvest.app/en/arvest-v1"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvest.app/fr/arvest-v1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arvest.app/en/arvest-v1"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://arvest.app/fr/arvest-v1</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arvest.app/en/arvest-v1"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arvest.app/fr/arvest-v1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arvest.app/en/arvest-v1"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://arvest.app/en/about/infrastructure</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://arvest.app/en/about/infrastructure"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arvest.app/fr/about/infrastructure"/>
