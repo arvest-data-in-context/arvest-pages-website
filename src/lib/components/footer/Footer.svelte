@@ -4,7 +4,7 @@
     import { lang } from '$lib/scripts/stores.js';
     import PageVocab from '$lib/data/vocab/footer.json';
     import TopVocab from '$lib/data/vocab/top_nav.json';
-    import { SECTIONS } from '$lib/scripts/nav.js';
+    import { SECTIONS, APP_URL } from '$lib/scripts/nav.js';
     let langVal;
 	lang.subscribe(value => {
 		langVal = value;
@@ -34,7 +34,8 @@
             <div class="menu_section">
                 <span class="menu_top_link">{PageVocab.connect[langVal]}</span>
                 <ul>
-                    <li><a href="https://workspace.arvest.app/" class="menu_lower_link">Arvest</a></li>
+                    <li><a href={APP_URL} class="menu_lower_link">Arvest</a></li>
+                    <li><a href="{base}/{langVal}/arvest-v1" class="menu_lower_link">{PageVocab.legacy[langVal]}</a></li>
                     <li><a href="https://peertube.arvest.app/" class="menu_lower_link">PeerTube</a></li>
                 </ul>
             </div>

@@ -8,7 +8,7 @@
     import { onMount } from 'svelte';
 
     import LangSelect from '$lib/components/top_nav/LangSelect.svelte';
-    import { SECTIONS } from '$lib/scripts/nav.js';
+    import { SECTIONS, APP_URL } from '$lib/scripts/nav.js';
 
     import { lang } from '$lib/scripts/stores.js';
     import PageVocab from '$lib/data/vocab/top_nav.json';
@@ -133,7 +133,7 @@
 
         <div class="right">
             <div class="lang_wide"><LangSelect /></div>
-            <a class="connect" href="https://workspace.arvest.app/">{PageVocab.connect[langVal]}</a>
+            <a class="connect" href={APP_URL}>{PageVocab.connect[langVal]}</a>
 
             <button
                 class="menu_button"
@@ -172,7 +172,7 @@
             </div>
             <div class="menu_foot">
                 <LangSelect />
-                <a class="connect in_menu" href="https://workspace.arvest.app/">{PageVocab.connect[langVal]}</a>
+                <a class="connect in_menu" href={APP_URL}>{PageVocab.connect[langVal]}</a>
             </div>
         </div>
     {/if}

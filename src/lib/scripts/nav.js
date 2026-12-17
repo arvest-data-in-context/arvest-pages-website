@@ -2,6 +2,11 @@
 // addresses (/en/community… forward to their first page) all read this one list.
 // `label` is a key of vocab/footer.json; `href` is under /<lang> unless `external`.
 
+// Where "Connect" goes: Arvest v2 (beta). The first version stays reachable from its own page
+// (/<lang>/arvest-v1), which explains that it is being retired.
+export const APP_URL = "https://workspace.arvest.app/playground/";
+export const LEGACY_APP_URL = "https://workspace.arvest.app/";
+
 export const SECTIONS = [
     {
         key: "community",
@@ -33,7 +38,8 @@ export const SECTIONS = [
             { label: "ecosystem", href: "/ecosystem" },
             { label: "extension", href: "/browser-extension" },
             { label: "mmm", href: "/mmm" },
-            { label: "lapa", href: "/lapa-editor" }
+            { label: "lapa", href: "/lapa-editor" },
+            { label: "plugins", href: "/plugins" }
         ]
     },
     {

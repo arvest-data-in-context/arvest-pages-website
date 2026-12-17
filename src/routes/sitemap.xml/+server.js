@@ -12,7 +12,7 @@ const PAGES = [
     '', '/community/projects', '/community/news',
     '/learn/tutorials', '/learn/iiif',
     '/api/ml', '/api/documentation',
-    '/ecosystem', '/browser-extension', '/mmm', '/lapa-editor',
+    '/ecosystem', '/browser-extension', '/mmm', '/lapa-editor', '/plugins', '/arvest-v1',
     '/about/infrastructure', '/about/team', '/about/cite',
     '/about/accessibility', '/about/credits', '/about/contact'
 ];

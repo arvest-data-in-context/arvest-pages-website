@@ -16,6 +16,7 @@
     import DemoShare from '$lib/components/front_page/demos/DemoShare.svelte';
 
     import { base } from '$app/paths';
+    import { APP_URL } from '$lib/scripts/nav.js';
 
     // Language handling:
     import { lang } from '$lib/scripts/stores.js';
@@ -45,15 +46,15 @@
 
 <div class="home_col">
     <aside class="card new_version_setion">
-        <span class="tag">Beta</span>
+        <span class="tag">v1</span>
         <div class="v2_text">
-            <p class="v2_title">{PageVocab.v2.title[langVal]}</p>
-            <p>{PageVocab.v2.description[langVal]}</p>
+            <p class="v2_title">{PageVocab.v1.title[langVal]}</p>
+            <p>{PageVocab.v1.description[langVal]}</p>
         </div>
         <BigButton
-            label = {PageVocab.v2.link[langVal].replace("->", "→")}
-            url = {"https://workspace.arvest.app/playground/"}
-            kind = "primary"
+            label = {PageVocab.v1.link[langVal]}
+            url = "{base}/{langVal}/arvest-v1"
+            kind = "quiet"
         />
     </aside>
 </div>
@@ -67,7 +68,7 @@
         <div class="actions">
             <BigButton
                 label = {PageVocab.start_creating[langVal]}
-                url = {"https://workspace.arvest.app/"}
+                url = {APP_URL}
                 kind = "primary"
                 size = "large"
             />

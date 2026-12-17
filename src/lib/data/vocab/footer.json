@@ -114,5 +114,13 @@
     "lapa": {
         "en": "LA-PA editor",
         "fr": "Éditeur LA-PA"
+    },
+    "plugins": {
+        "en": "Plugins for other tools",
+        "fr": "Plugins pour d'autres outils"
+    },
+    "legacy": {
+        "en": "Arvest v1 (being retired)",
+        "fr": "Arvest v1 (en fin de vie)"
     }
 }
